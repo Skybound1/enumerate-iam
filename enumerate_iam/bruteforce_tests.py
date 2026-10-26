@@ -874,10 +874,6 @@ BRUTEFORCE_TESTS = {
         "list_replays",
         "list_rules"
     ],
-    "finspace": [
-        "list_environments",
-        "list_kx_environments"
-    ],
     "firehose": [
         "list_delivery_streams"
     ],
@@ -2183,13 +2179,6 @@ BRUTEFORCE_TESTS = {
     "timestream-influxdb": [
         "list_db_instances",
         "list_db_parameter_groups"
-    ],
-    "tnb": [
-        "list_sol_function_instances",
-        "list_sol_function_packages",
-        "list_sol_network_instances",
-        "list_sol_network_operations",
-        "list_sol_network_packages"
     ],
     "transcribe": [
         "list_call_analytics_categories",
